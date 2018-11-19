@@ -1,0 +1,19 @@
+## Heroku deploy
+https://dashboard.heroku.com/apps/ktus<br>
+**Username (email):** ngankhanh@gmail.com <br>
+**Password:** Herokuapps123
+
+## Google sign-in API
+https://console.cloud.google.com/
+
+## Third Comment System
+https://commento.io/
+
+
+## Components, packages, open sources
+**Froala Editor**
+https://www.froala.com/wysiwyg-editor
+<br>**Bootstrap components**
+https://getbootstrap.com/docs/4.1/examples/
+<br>**Medium clap effect**
+https://codepen.io/ohansemmanuel/pen/dVdvJQ
