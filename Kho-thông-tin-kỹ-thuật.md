@@ -9,6 +9,10 @@ https://console.cloud.google.com/
 ## Third Comment System
 https://commento.io/
 
+## mySQL
+https://www.db4free.net/phpMyAdmin/db_structure.php?server=1&db=kitus_team<br>
+**Username (email):** kitus_team<br>
+**Password:** 22121996<br>
 
 ## Components, packages, open sources
 **Froala Editor**
