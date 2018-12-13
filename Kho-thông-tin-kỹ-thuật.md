@@ -1,6 +1,6 @@
 ## Heroku deploy
 https://dashboard.heroku.com/apps/ktus<br>
-**Username (email):** ngankhanh@gmail.com <br>
+**Username (email):** ngankhanh98@gmail.com <br>
 **Password:** Herokuapps123
 
 ## Google sign-in API
